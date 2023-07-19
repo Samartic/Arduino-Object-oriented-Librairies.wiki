@@ -70,10 +70,10 @@ void loop(){
     bool j2_isengaged = 1;
   }
   //bool isengaged = (count % 2 != 0)? True: False;
-// 50 lines and i didn' even start trying doing some logic for the potentiometer value and i made a for  loop that most forgot
 
 }
 ```
+50 lines and i didn' even start trying doing some logic for the potentiometer value and i made a for  loop that most forgot
 
 # Now Here's with the joystick library that is litterally more than half of the lenght 
 
