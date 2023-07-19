@@ -75,7 +75,7 @@ void loop(){
 }
 ```
 
-# Now Here's with the joystick library with half of the code 
+# Now Here's with the joystick library that is litterally more than half of the lenght 
 
 ```cpp
 #include "Joystick.h"
