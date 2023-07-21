@@ -1,3 +1,5 @@
+
+![image](https://github.com/Samartic/Arduino-Object-oriented-Librairies/assets/113354976/e27fa5da-4fb1-486b-a9e6-f8142def4d3a)
 ## What is the Arduino OOP Library Project?
 
 The Arduino OOP Library Project aims to create an exhaustive library collection for Arduino components, providing a structured approach to simplify and abstract code for better readability. The project's goal is to offer a more explicit and intuitive way to code, benefiting beginners and experienced users alike.
